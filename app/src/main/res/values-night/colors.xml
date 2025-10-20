@@ -1,3 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Night tweaks (you can extend these later) -->
+    <color name="md_theme_dark_primary">#CFBCFF</color>
+    <color name="md_theme_dark_onPrimary">#381E72</color>
+
+    <!-- keep bw colors identical -->
+    <color name="bw_black">#000000</color>
+    <color name="bw_white">#FFFFFF</color>
 </resources>

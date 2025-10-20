@@ -1,3 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- Base app theme -->
+    <style name="Theme.Assignment2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorSecondary">#10B981</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#111827</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#000000</item>
+
+        <item name="toolbarStyle">@style/Widget.Assignment2.Toolbar</item>
+    </style>
+
+    <!-- General toolbar look -->
+    <style name="Widget.Assignment2.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="subtitleTextColor">?attr/colorOnSurface</item>
+        <item name="navigationIconTint">?attr/colorOnSurface</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+    <!-- Details screen toolbar (dark) -->
+    <style name="Widget.Assignment2.Toolbar.Details" parent="Widget.Assignment2.Toolbar">
+        <item name="android:background">#1F2937</item> <!-- slate-800 -->
+        <item name="titleTextColor">#FFFFFFFF</item>
+        <item name="subtitleTextColor">#FFFFFFFF</item>
+        <item name="navigationIconTint">#FFFFFFFF</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- Missing overlay referenced by fragment_details.xml -->
+    <style name="ThemeOverlay.Assignment2.DetailsBar" parent="ThemeOverlay.Material3">
+        <item name="colorSurface">#1F2937</item>
+        <item name="colorOnSurface">#FFFFFFFF</item>
+    </style>
+
+    <!-- Optional: softer surface for Details content -->
+    <style name="ThemeOverlay.Assignment2.DetailsContent" parent="ThemeOverlay.Material3">
+        <item name="colorSurface">#F8FAFC</item>
+        <item name="colorOnSurface">#111827</item>
+    </style>
+
+
+            <!-- Core colors -->
+
+
+
 </resources>

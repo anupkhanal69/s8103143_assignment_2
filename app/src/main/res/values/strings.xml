@@ -1,3 +1,31 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Assignment 2</string>
+
+    <!-- Titles -->
+    <string name="login">Login</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_details">Details</string>
+
+    <!-- Login -->
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="label_location">Location</string>
+    <string name="btn_login">Log in</string>
+
+    <!-- Dashboard / Details labels -->
+    <string name="label_ticker">Ticker</string>
+    <string name="label_type">Type</string>
+    <string name="label_price">Price</string>
+    <string name="label_yield">Dividend Yield</string>
+    <string name="label_description">Description</string>
+    <string name="toggle_theme">Toggle theme</string>
+    <string name="back">Back</string>
+    <string name="details_not_found">Details not found.</string>
+    <string name="details_title">Details</string>
+    <string-array name="locations">
+        <item>Sydney</item>
+        <item>Brisbane</item>
+        <item>Footscray</item>
+    </string-array>
+
 </resources>

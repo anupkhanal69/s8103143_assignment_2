@@ -1,9 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="96dp" android:height="96dp"
-    android:viewportWidth="96" android:viewportHeight="96">
-    <!-- coin -->
-    <path android:fillColor="#FFFFFFFF" android:pathData="M48,6a42,42 0,1 1,0 84a42,42 0,1 1,0 -84z"/>
-    <!-- rupee symbol -->
-    <path android:fillColor="#FF000000"
-        android:pathData="M32,26h32v6H50c2.9,2.2 7,3 12,3v6c-7.3,0 -12.8,-1.7 -16.7,-5H32v-6h12.2c-0.5,-1.9 -0.7,-3.9 -0.7,-6H32v-6zM44,44h8l-16,24h-8z"/>
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Simple rupee sign -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M6,4h11v2H12.77c0.56,0.58 0.95,1.29 1.15,2H17v2h-3.01c-0.45,2.28 -2.39,3.76 -5.21,4.03L17,20v2l-12,-4v-2.02l1.16,-0.09c2.66,-0.2 4.32,-1.17 4.78,-2.89H6v-2h5.88c-0.25,-0.92 -0.83,-1.6 -1.76,-2H6V4z"/>
 </vector>
