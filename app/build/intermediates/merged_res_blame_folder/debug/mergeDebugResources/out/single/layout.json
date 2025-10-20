@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-mergeDebugResources-52:\\layout\\fragment_details.xml",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\fragment_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-mergeDebugResources-52:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "au.edu.vu.assignment2.app-mergeDebugResources-52:/layout/fragment_details.xml",
+        "source": "au.edu.vu.assignment2.app-main-55:/layout/fragment_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-mergeDebugResources-52:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-mergeDebugResources-52:\\layout\\fragment_login.xml",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-mergeDebugResources-52:\\layout\\item_entity.xml",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\item_entity.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-mergeDebugResources-52:\\layout\\item_asset.xml",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\item_asset.xml"
+    }
+]

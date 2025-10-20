@@ -1,0 +1,154 @@
+[
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_ic_theme.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\ic_theme.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\raw_trading_loop.json.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\raw\\trading_loop.json"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_ic_rupee.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\ic_rupee.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_ic_arrow_back_24.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\ic_arrow_back_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\menu_top_app_bar_menu.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\menu\\top_app_bar_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_logo_default.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_logo_default.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_edittext_bg.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\edittext_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_vfiax.jpeg.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\vfiax.jpeg"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_rounded_card_bg.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\rounded_card_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_investments_banner.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_investments_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "au.edu.vu.assignment2.app-debug-53:/layout_fragment_details.xml.flat",
+        "source": "au.edu.vu.assignment2.app-main-55:/layout/fragment_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_ic_back_24.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\ic_back_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\layout_item_asset.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\item_asset.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_appl.png.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\appl.png"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_btc.png.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\btc.png"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_logo_gld.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_logo_gld.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_vbmfx.png.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\vbmfx.png"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_logo_bitcoin.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_logo_bitcoin.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\raw_stock_bg.json.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\raw\\stock_bg.json"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_logo_samsung.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_logo_samsung.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\layout_fragment_details.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\fragment_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_vnq.png.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\vnq.png"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_logo_apple.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_logo_apple.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_spy.png.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\spy.png"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\layout_item_entity.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\layout\\item_entity.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_logo_vanguard.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_logo_vanguard.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_gld.jpeg.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\gld.jpeg"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_ic_half_moon.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\ic_half_moon.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\anim_rotate_coin.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\anim\\rotate_coin.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_bg_logo_spy.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\bg_logo_spy.xml"
+    },
+    {
+        "merged": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-debug-53:\\drawable_gradient_fade_bottom.xml.flat",
+        "source": "C:\\Users\\anupk\\.gradle\\daemon\\8.7\\au.edu.vu.assignment2.app-main-55:\\drawable\\gradient_fade_bottom.xml"
+    }
+]

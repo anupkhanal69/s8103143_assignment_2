@@ -1,0 +1,1 @@
+[{"navFile":"src\\main\\res\\navigation\\nav_graph.xml","javaFiles":["au.edu.vu.assignment2.NavGraphDirections","au.edu.vu.assignment2.ui.login.LoginFragmentDirections","au.edu.vu.assignment2.ui.dashboard.DashboardFragmentDirections","au.edu.vu.assignment2.ui.details.DetailsFragmentDirections","au.edu.vu.assignment2.ui.details.DetailsFragmentArgs"]}]

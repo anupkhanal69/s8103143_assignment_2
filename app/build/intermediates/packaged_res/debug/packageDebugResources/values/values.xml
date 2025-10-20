@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="locations">
+        <item>Sydney</item>
+        <item>Brisbane</item>
+        <item>Footscray</item>
+    </string-array>
+    <color name="ic_launcher_background">#3F51B5</color>
+    <color name="md3_background">#FFFBFE</color>
+    <color name="md3_onBackground">#1C1B1F</color>
+    <color name="md3_onPrimary">#FFFFFF</color>
+    <color name="md3_onSecondary">#FFFFFF</color>
+    <color name="md3_onSurface">#1C1B1F</color>
+    <color name="md3_onTertiary">#FFFFFF</color>
+    <color name="md3_outline">#79747E</color>
+    <color name="md3_primary">#6750A4</color>
+    <color name="md3_secondary">#625B71</color>
+    <color name="md3_surface">#FFFBFE</color>
+    <color name="md3_tertiary">#7D5260</color>
+    <string name="app_name">Assignment 2</string>
+    <string name="back">Back</string>
+    <string name="btn_login">Log in</string>
+    <string name="details_not_found">Details not found.</string>
+    <string name="details_title">Details</string>
+    <string name="label_description">Description</string>
+    <string name="label_location">Location</string>
+    <string name="label_price">Price</string>
+    <string name="label_ticker">Ticker</string>
+    <string name="label_type">Type</string>
+    <string name="label_yield">Dividend Yield</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_details">Details</string>
+    <string name="toggle_theme">Toggle theme</string>
+    <string name="username">Username</string>
+    <style name="Theme.Assignment2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorSecondary">#10B981</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#111827</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#000000</item>
+
+        <item name="toolbarStyle">@style/Widget.Assignment2.Toolbar</item>
+    </style>
+    <style name="ThemeOverlay.Assignment2.DetailsBar" parent="ThemeOverlay.Material3">
+        <item name="colorSurface">#1F2937</item>
+        <item name="colorOnSurface">#FFFFFFFF</item>
+    </style>
+    <style name="ThemeOverlay.Assignment2.DetailsContent" parent="ThemeOverlay.Material3">
+        <item name="colorSurface">#F8FAFC</item>
+        <item name="colorOnSurface">#111827</item>
+    </style>
+    <style name="Widget.Assignment2.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="subtitleTextColor">?attr/colorOnSurface</item>
+        <item name="navigationIconTint">?attr/colorOnSurface</item>
+        <item name="elevation">4dp</item>
+    </style>
+    <style name="Widget.Assignment2.Toolbar.Details" parent="Widget.Assignment2.Toolbar">
+        <item name="android:background">#1F2937</item> 
+        <item name="titleTextColor">#FFFFFFFF</item>
+        <item name="subtitleTextColor">#FFFFFFFF</item>
+        <item name="navigationIconTint">#FFFFFFFF</item>
+        <item name="elevation">6dp</item>
+    </style>
+</resources>
